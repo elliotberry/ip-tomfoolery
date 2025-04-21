@@ -1,0 +1,15 @@
+{
+  "name": "detect-tomfoolery",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "start": "wrangler dev"
+  },
+  "dependencies": {
+    "itty-router": "^5.0.18",
+    "wrangler": "^4.12.0"
+  }
+}
